@@ -5,10 +5,11 @@ from playwright.sync_api import sync_playwright
 import json, sys
 BASE = pathlib.Path(__file__).resolve().parent
 FONTS = (BASE / "fonts").resolve()
-MUSIC = str(BASE / "musik" / "musik-kalem.mp3")
 # Pakai: python3 reels_pov.py spec.json out.mp4
 # spec.json = {"chip":"// pov koder","pill":"REELS","scenes":[["label","teks [[highlight]]","small|null"],...,["","LIST:Item1|Item2",null],["","CTA:Judul CTA\n[[highlight]]",null]],"durations":[2.2,...]}
 SPEC = json.loads(pathlib.Path(sys.argv[1]).read_text())
+# "music": kalem | upbeat | tegang | lofi  (file musik/musik-<nama>.mp3; default kalem)
+MUSIC = str(BASE / "musik" / f"musik-{SPEC.get('music', 'kalem')}.mp3")
 OUTFILE = pathlib.Path(sys.argv[2]).resolve()
 OUT = OUTFILE.parent / "_reels_frames"; OUT.mkdir(parents=True, exist_ok=True)
 
