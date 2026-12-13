@@ -1,0 +1,34 @@
+{
+ "chip": "// tim k3 puskesmas",
+ "pill": "REELS",
+ "theme": "gelap",
+ "music": "kalem",
+ "scenes": [
+  [
+   "indikator k3 nomor 1:",
+   "Komitmen Kepala Puskesmas,\n[[dituangkan dalam\nLembar Komitmen.]]",
+   "small"
+  ],
+  [
+   "tapi ingat:",
+   "Komitmen itu\nditandatangani\n[[bersama petugas.]]",
+   "small"
+  ],
+  [
+   "bukti dasarnya:",
+   "LIST:Kebijakan tertulis|SK Tim K3|Lembar komitmen",
+   null
+  ],
+  [
+   "",
+   "CTA:Komitmen\n[[yang bisa ditunjukkan.]]",
+   null
+  ]
+ ],
+ "durations": [
+  4.8,
+  4.2,
+  4.8,
+  4.0
+ ]
+}

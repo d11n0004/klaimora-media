@@ -1,0 +1,34 @@
+{
+ "chip": "// tim mutu puskesmas",
+ "pill": "REELS",
+ "theme": "gelap",
+ "music": "tegang",
+ "scenes": [
+  [
+   "tim mutu,",
+   "Ada insiden\nkeselamatan pasien,\n[[form-nya lengkap?]]",
+   "small"
+  ],
+  [
+   "investigasi pakai RCA,",
+   "tapi form yang beredar\n[[tanpa kolom grading]]\ndan penutupan CAPA.",
+   "small"
+  ],
+  [
+   "cek form kamu:",
+   "LIST:Kolom grading|Investigasi RCA|Penutupan CAPA",
+   null
+  ],
+  [
+   "",
+   "CTA:Insiden dicatat\n[[sampai tertutup.]]",
+   null
+  ]
+ ],
+ "durations": [
+  4.4,
+  4.8,
+  4.8,
+  4.0
+ ]
+}

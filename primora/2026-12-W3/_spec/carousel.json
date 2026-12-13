@@ -1,0 +1,368 @@
+[
+ {
+  "type": "cover",
+  "chip": "Tim Mutu Puskesmas",
+  "pill": "KETUA TIM MUTU",
+  "title": "Template mutu\nkamu masih kutip\n[[aturan yang dicabut?]]",
+  "sub": "Cek dasar hukum di dokumen lama sebelum dipakai lagi.",
+  "file": "2026-12-21-edukasi-regulasi-mutu-01.png",
+  "lane": "edukasi",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "sudah dicabut",
+  "title": "Dicabut [[Permenkes 19/2024]]",
+  "items": [
+   [
+    "✕",
+    "Permenkes 44/2016"
+   ],
+   [
+    "✕",
+    "Permenkes 43/2019"
+   ],
+   [
+    "✕",
+    "Permenkes 14/2021"
+   ]
+  ],
+  "note": "Template lama yang masih mengutip aturan ini perlu diperiksa ulang.",
+  "file": "2026-12-21-edukasi-regulasi-mutu-02.png",
+  "lane": "edukasi",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "rujukan yang dipakai",
+  "title": "Rujukan [[mutu & akreditasi]]",
+  "items": [
+   [
+    "1",
+    "Permenkes 34/2022"
+   ],
+   [
+    "2",
+    "KMK Nomor HK.01.07/MENKES/165/2023"
+   ],
+   [
+    "3",
+    "Permenkes 30/2022"
+   ]
+  ],
+  "file": "2026-12-21-edukasi-regulasi-mutu-03.png",
+  "lane": "edukasi",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "permenkes 34/2022 pasal 13–15",
+  "title": "Persiapan [[akreditasi]] meliputi",
+  "title_size": 56,
+  "items": [
+   [
+    "1",
+    "Self-assessment"
+   ],
+   [
+    "2",
+    "Program peningkatan mutu"
+   ],
+   [
+    "3",
+    "Indikator mutu"
+   ],
+   [
+    "4",
+    "Pelaporan insiden keselamatan pasien"
+   ],
+   [
+    "5",
+    "Pengajuan survei"
+   ]
+  ],
+  "file": "2026-12-21-edukasi-regulasi-mutu-04.png",
+  "lane": "edukasi",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Tim Mutu Puskesmas",
+  "pill": "SIMPAN INI",
+  "title": "Cek [[dasar hukum]]\nsebelum dokumen\nditetapkan",
+  "sub": "Buka SK, pedoman, dan SPO mutu kamu. Masih menyebut aturan yang sudah dicabut?",
+  "go": "kirim ke rekan Tim Mutu →",
+  "file": "2026-12-21-edukasi-regulasi-mutu-05.png",
+  "lane": "edukasi",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Tim Mutu Puskesmas",
+  "pill": "KETUA TIM MUTU",
+  "title": "Surveior tidak\nberhenti di\n[[dashboard]]",
+  "sub": "Yang ditelusuri: apakah tindak lanjutnya sudah sampai tertutup.",
+  "file": "2026-12-23-edukasi-tindak-lanjut-mutu-01.png",
+  "lane": "edukasi",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "point",
+  "num": "01",
+  "label": "indikator tak capai target",
+  "title": "Angka ada, tapi [[analisisnya]] mana?",
+  "body": "Angka indikator sudah terkumpul, tetapi analisis tren dan rencana tindak lanjutnya tidak terdokumentasi.",
+  "box_label": "yang perlu ada",
+  "box": "Analisis tren + rencana perbaikan berbasis indikator.",
+  "file": "2026-12-23-edukasi-tindak-lanjut-mutu-02.png",
+  "lane": "edukasi",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "point",
+  "num": "02",
+  "label": "temuan audit internal",
+  "title": "Temuan lama tanpa [[log tindak lanjut]]",
+  "body": "Kalau tidak ada log, verifikasi penutupan temuan tidak bisa ditunjukkan saat diminta.",
+  "box_label": "yang perlu ada",
+  "box": "Formulir CAPA, log tindak lanjut, dan verifikasi penutupan temuan.",
+  "file": "2026-12-23-edukasi-tindak-lanjut-mutu-03.png",
+  "lane": "edukasi",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "alur bukti",
+  "title": "Rantai yang [[ditelusuri]]",
+  "items": [
+   [
+    "1",
+    "Data indikator"
+   ],
+   [
+    "2",
+    "Analisis tren"
+   ],
+   [
+    "3",
+    "Rencana tindak lanjut"
+   ],
+   [
+    "4",
+    "CAPA dan log tindak lanjut"
+   ],
+   [
+    "5",
+    "Verifikasi penutupan"
+   ]
+  ],
+  "file": "2026-12-23-edukasi-tindak-lanjut-mutu-04.png",
+  "lane": "edukasi",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Tim Mutu Puskesmas",
+  "pill": "SIMPAN INI",
+  "title": "Rekomendasi jangan\n[[berhenti di rapat]]",
+  "sub": "Cek satu temuan lama: bukti penutupannya bisa kamu tunjukkan sekarang?",
+  "go": "tulis di komentar →",
+  "file": "2026-12-23-edukasi-tindak-lanjut-mutu-05.png",
+  "lane": "edukasi",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Ceklis Tim Mutu",
+  "pill": "SIMPAN",
+  "title": "Ceklis cepat:\ndokumen [[inti]]\nTim Mutu",
+  "sub": "Centang yang sudah ada di Puskesmas kamu.",
+  "file": "2026-12-25-ceklis-dokumen-tim-mutu-01.png",
+  "lane": "ceklis",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "organisasi",
+  "title": "Dasar [[tim]]",
+  "items": [
+   [
+    "✓",
+    "SK Penanggung Jawab Mutu dan Tim Mutu"
+   ],
+   [
+    "✓",
+    "SK Tim Audit Internal"
+   ],
+   [
+    "✓",
+    "Struktur organisasi Tim Mutu"
+   ],
+   [
+    "✓",
+    "Uraian tugas dan matriks delegasi"
+   ]
+  ],
+  "file": "2026-12-25-ceklis-dokumen-tim-mutu-02.png",
+  "lane": "ceklis",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "pengendalian dokumen",
+  "title": "Dokumen [[terkendali]]",
+  "items": [
+   [
+    "✓",
+    "Pedoman tata naskah dan pengendalian dokumen"
+   ],
+   [
+    "✓",
+    "Daftar induk dokumen dan retensi"
+   ],
+   [
+    "✓",
+    "Lembar pengesahan dan riwayat perubahan"
+   ],
+   [
+    "✓",
+    "Bukti sosialisasi SK dan program mutu"
+   ]
+  ],
+  "file": "2026-12-25-ceklis-dokumen-tim-mutu-03.png",
+  "lane": "ceklis",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "pemantauan",
+  "title": "Bukti yang [[jalan]]",
+  "items": [
+   [
+    "✓",
+    "Profil indikator INM, IMPP, IMPEL"
+   ],
+   [
+    "✓",
+    "Register risiko"
+   ],
+   [
+    "✓",
+    "Laporan dan investigasi insiden (RCA)"
+   ],
+   [
+    "✓",
+    "Formulir CAPA dan log tindak lanjut"
+   ]
+  ],
+  "file": "2026-12-25-ceklis-dokumen-tim-mutu-04.png",
+  "lane": "ceklis",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Ceklis Tim Mutu",
+  "pill": "LANJUTKAN",
+  "title": "Centang yang\n[[sudah ada]],\nkejar yang belum",
+  "sub": "Template apa pun tetap draf: sesuaikan dan tetapkan oleh Kepala Puskesmas.",
+  "go": "kirim ke rekan Tim Mutu →",
+  "file": "2026-12-25-ceklis-dokumen-tim-mutu-05.png",
+  "lane": "ceklis",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Untuk Ketua Tim Mutu",
+  "pill": "PAKET DOKUMEN",
+  "title": "Dokumen inti\nTim Mutu dalam\n[[satu paket]]",
+  "sub": "60 dokumen Word (termasuk 9 SPO) + 5 alat Excel. Tinggal isi kolom kuning.",
+  "file": "2026-12-27-jualan-paket-tim-mutu-01.png",
+  "lane": "jualan",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "point",
+  "num": "✕",
+  "label": "masalahnya",
+  "title": "Baru menjabat, dokumen [[warisan]] tidak ketemu",
+  "body": "SK Tim Mutu dan uraian tugas diminta saat pembinaan, rekap bulanan masih manual dari format berbeda-beda.",
+  "file": "2026-12-27-jualan-paket-tim-mutu-02.png",
+  "lane": "jualan",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "isi paket · word",
+  "title": "6 folder [[siap edit]]",
+  "items": [
+   [
+    "00",
+    "Mulai di sini + Rencana Kerja 30 Hari"
+   ],
+   [
+    "01",
+    "Pedoman dan organisasi"
+   ],
+   [
+    "02",
+    "9 SPO mutu"
+   ],
+   [
+    "03",
+    "Program kerja, formulir, laporan"
+   ],
+   [
+    "04",
+    "Supervisi dan audit"
+   ],
+   [
+    "05",
+    "Indikator mutu"
+   ]
+  ],
+  "file": "2026-12-27-jualan-paket-tim-mutu-03.png",
+  "lane": "jualan",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "isi paket · excel",
+  "title": "Alat pantau [[otomatis]]",
+  "items": [
+   [
+    "✓",
+    "Dashboard indikator INM, IMPP, IMPEL"
+   ],
+   [
+    "✓",
+    "Register tindak lanjut dan CAPA"
+   ],
+   [
+    "✓",
+    "Register risiko dan skor mitigasi"
+   ],
+   [
+    "✓",
+    "Jadwal rekam mutu"
+   ],
+   [
+    "✓",
+    "Rekap self-assessment dan audit internal"
+   ]
+  ],
+  "file": "2026-12-27-jualan-paket-tim-mutu-04.png",
+  "lane": "jualan",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Paket Dokumen Tim Mutu",
+  "pill": "PRIMORA",
+  "title": "Mulai dari draf,\n[[bukan dari nol]]",
+  "sub": "Template draf, sesuaikan dan tetapkan oleh Kepala Puskesmas.",
+  "go": "cek detail isinya di link bio →",
+  "file": "2026-12-27-jualan-paket-tim-mutu-05.png",
+  "lane": "jualan",
+  "counter": "05 / 05"
+ }
+]

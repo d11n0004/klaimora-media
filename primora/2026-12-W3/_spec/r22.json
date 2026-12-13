@@ -1,0 +1,34 @@
+{
+ "chip": "// pov ketua tim mutu",
+ "pill": "POV",
+ "theme": "navy",
+ "music": "upbeat",
+ "scenes": [
+  [
+   "pov:",
+   "Baru terima\nSK Ketua Tim Mutu,\n[[dokumen warisan nggak ada.]]",
+   "small"
+  ],
+  [
+   "lalu kapus minta:",
+   "LIST:SK Tim Mutu|Uraian tugas|Program mutu",
+   null
+  ],
+  [
+   "",
+   "Mulai dari\n[[daftar periksa kesiapan]],\nbukan dari panik.",
+   "small"
+  ],
+  [
+   "",
+   "CTA:Petakan dulu,\n[[baru susun.]]",
+   null
+  ]
+ ],
+ "durations": [
+  4.6,
+  4.8,
+  4.4,
+  4.0
+ ]
+}
