@@ -90,7 +90,9 @@ def slide_html(p):
         inner = f'<div class="chip">{e(p["chip"])}</div><div class="mid" style="top:200px"><div class="pill">{e(p["pill"])}</div><h2>{e(p["title"])}</h2><div class="case">{e(p["case"])}</div>{opts}<div class="go">{e(p.get("go",""))}</div></div>'
     elif t == "sales":
         mock = f'<img class="mock" src="data:image/png;base64,{base64.b64encode((BASE/p["mockup"]).read_bytes()).decode()}">' if p.get("mockup") else ""
-        inner = f'<div class="chip">{e(p["chip"])}</div>{mock}<div class="mid" style="top:250px;right:88px"><div class="pill">{e(p["pill"])}</div><h1 style="font-size:80px;max-width:900px">{e(p["title"])}</h1><div class="sub" style="max-width:480px;font-size:34px">{e(p["sub"])}</div><div class="price"><s>{e(p["strike"])}</s><b>{e(p["price"])}</b></div><div class="btn">{e(p["cta"])}</div></div>'
+        # Aturan 18 Des 2026: tanpa harga di gambar. Harga hanya dirender kalau "price" diisi eksplisit (default: kosong).
+        price_html = f'<div class="price"><s>{e(p["strike"])}</s><b>{e(p["price"])}</b></div>' if p.get("price") else ""
+        inner = f'<div class="chip">{e(p["chip"])}</div>{mock}<div class="mid" style="top:250px;right:88px"><div class="pill">{e(p["pill"])}</div><h1 style="font-size:80px;max-width:900px">{e(p["title"])}</h1><div class="sub" style="max-width:480px;font-size:34px">{e(p["sub"])}</div>{price_html}<div class="btn">{e(p["cta"])}</div></div>'
     else:
         raise ValueError(t)
     return f'<html><head><meta charset="utf-8"><style>{CSS % {"f": FONTS}}</style></head><body><div class="s" style="{vars_}">{inner}{foot}</div></body></html>'
