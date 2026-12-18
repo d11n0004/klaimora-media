@@ -1,0 +1,50 @@
+{
+  "rapihr": {
+    "nama": "Rapi HR", "huruf": "R", "handle": "Kit HR & Payroll",
+    "logo_bg": "#D4A843", "logo_fg": "#0f1e3d", "footer": "#0f1e3d", "footer_soft": "#C8D3E6", "footer_num": "#D4A843",
+    "btn_bg": "#0f1e3d", "btn_fg": "#D4A843",
+    "disclaimer": "Template draf, sesuaikan dengan kondisi perusahaan. Bukan konsultasi hukum/pajak resmi.",
+    "lanes": {
+      "edukasi": {"bg":"#0f1e3d","ink":"#FFFFFF","hl":"#D4A843","body":"#C8D3E6","chip":"#D4A843","pill":"#D4A843","pillfg":"#0f1e3d","box":"#162C50","boxb":"#2A4270","boxl":"#D4A843","badge":"#D4A843","badgefg":"#0f1e3d","wm":"#13254A"},
+      "ceklis":  {"bg":"#FBF7EC","ink":"#0f1e3d","hl":"#9A7420","body":"#3F3F46","chip":"#9A7420","pill":"#0f1e3d","pillfg":"#FBF7EC","box":"#FFFFFF","boxb":"#E8DCB8","boxl":"#9A7420","badge":"#D4A843","badgefg":"#0f1e3d","wm":"#F3ECD8"},
+      "pov":     {"bg":"#162C50","ink":"#FFFFFF","hl":"#FF7A59","body":"#C8D3E6","chip":"#FF7A59","pill":"#FF7A59","pillfg":"#0f1e3d","box":"#1D3864","boxb":"#2F4C80","boxl":"#FF7A59","badge":"#FF7A59","badgefg":"#0f1e3d","wm":"#1A335C"},
+      "jualan":  {"bg":"#D4A843","ink":"#0f1e3d","hl":"#FFFFFF","body":"#1F1A0A","chip":"#0f1e3d","pill":"#0f1e3d","pillfg":"#D4A843","box":"#FBF3DD","boxb":"#E9CF86","boxl":"#7A5A12","badge":"#0f1e3d","badgefg":"#D4A843","wm":"#DDB65C"}
+    },
+    "reels": {
+      "gelap": {"bg":"#0f1e3d","ink":"#FFFFFF","hl":"#D4A843","soft":"#C8D3E6","pill":"#D4A843","pillfg":"#0f1e3d","wm":"#13254A"},
+      "terang":{"bg":"#162C50","ink":"#FFFFFF","hl":"#FF7A59","soft":"#C8D3E6","pill":"#FF7A59","pillfg":"#0f1e3d","wm":"#1A335C"}
+    }
+  },
+  "ruangtu": {
+    "nama": "Ruang TU", "huruf": "R", "handle": "Kit Administrasi Sekolah",
+    "logo_bg": "#facc15", "logo_fg": "#312e81", "footer": "#1e1b4b", "footer_soft": "#C7D2FE", "footer_num": "#facc15",
+    "btn_bg": "#312e81", "btn_fg": "#facc15",
+    "disclaimer": "Template draf, sesuaikan dengan kebijakan sekolah/dinas. Bukan dokumen resmi Kemendikdasmen.",
+    "lanes": {
+      "edukasi": {"bg":"#2b2190","ink":"#FFFFFF","hl":"#ffd43b","body":"#C7D2FE","chip":"#ffd43b","pill":"#ffd43b","pillfg":"#1e1b4b","box":"#3730a3","boxb":"#4f46e5","boxl":"#ffd43b","badge":"#ffd43b","badgefg":"#1e1b4b","wm":"#30279B"},
+      "ceklis":  {"bg":"#FEFCE8","ink":"#1e1b4b","hl":"#a16207","body":"#3F3F46","chip":"#a16207","pill":"#312e81","pillfg":"#FEFCE8","box":"#FFFFFF","boxb":"#FDE68A","boxl":"#a16207","badge":"#facc15","badgefg":"#1e1b4b","wm":"#FBF5CC"},
+      "pov":     {"bg":"#1e1b4b","ink":"#FFFFFF","hl":"#facc15","body":"#C7D2FE","chip":"#facc15","pill":"#facc15","pillfg":"#1e1b4b","box":"#29256A","boxb":"#3B3690","boxl":"#facc15","badge":"#facc15","badgefg":"#1e1b4b","wm":"#24205A"},
+      "jualan":  {"bg":"#facc15","ink":"#1e1b4b","hl":"#312e81","body":"#1F1A0A","chip":"#1e1b4b","pill":"#1e1b4b","pillfg":"#facc15","box":"#FEF9C3","boxb":"#FDE047","boxl":"#854d0e","badge":"#1e1b4b","badgefg":"#facc15","wm":"#F7D43A"}
+    },
+    "reels": {
+      "gelap": {"bg":"#2b2190","ink":"#FFFFFF","hl":"#ffd43b","soft":"#C7D2FE","pill":"#ffd43b","pillfg":"#1e1b4b","wm":"#30279B"},
+      "terang":{"bg":"#1e1b4b","ink":"#FFFFFF","hl":"#facc15","soft":"#C7D2FE","pill":"#facc15","pillfg":"#1e1b4b","wm":"#24205A"}
+    }
+  },
+  "arsipa": {
+    "nama": "Arsipa", "huruf": "A", "handle": "Kit Desa, Koperasi & Pemda",
+    "logo_bg": "#fef3c7", "logo_fg": "#7f1d1d", "footer": "#450a0a", "footer_soft": "#FDE2C4", "footer_num": "#fde68a",
+    "btn_bg": "#7f1d1d", "btn_fg": "#fef3c7",
+    "disclaimer": "Template draf, sesuaikan dengan Perdes, AD/ART, atau kebijakan daerah masing-masing. Bukan dokumen resmi Kemendes, Kemenkop, atau Kemendagri.",
+    "lanes": {
+      "edukasi": {"bg":"#7f1d1d","ink":"#FFFFFF","hl":"#fde68a","body":"#FDE2C4","chip":"#fde68a","pill":"#fde68a","pillfg":"#450a0a","box":"#8F2626","boxb":"#A63A3A","boxl":"#fde68a","badge":"#fde68a","badgefg":"#450a0a","wm":"#862020"},
+      "ceklis":  {"bg":"#fef3c7","ink":"#450a0a","hl":"#991b1b","body":"#3F3F46","chip":"#991b1b","pill":"#7f1d1d","pillfg":"#fef3c7","box":"#FFFFFF","boxb":"#F5D9A8","boxl":"#991b1b","badge":"#991b1b","badgefg":"#fef3c7","wm":"#FBEBB6"},
+      "pov":     {"bg":"#450a0a","ink":"#FFFFFF","hl":"#fde68a","body":"#FDE2C4","chip":"#fde68a","pill":"#fde68a","pillfg":"#450a0a","box":"#5A1414","boxb":"#742020","boxl":"#fde68a","badge":"#fde68a","badgefg":"#450a0a","wm":"#4F0F0F"},
+      "jualan":  {"bg":"#fef3c7","ink":"#7f1d1d","hl":"#991b1b","body":"#3F1A0A","chip":"#7f1d1d","pill":"#7f1d1d","pillfg":"#fef3c7","box":"#FFFFFF","boxb":"#F0CF8F","boxl":"#991b1b","badge":"#7f1d1d","badgefg":"#fef3c7","wm":"#FBEAB0"}
+    },
+    "reels": {
+      "gelap": {"bg":"#7f1d1d","ink":"#FFFFFF","hl":"#fde68a","soft":"#FDE2C4","pill":"#fde68a","pillfg":"#450a0a","wm":"#862020"},
+      "terang":{"bg":"#450a0a","ink":"#FFFFFF","hl":"#fde68a","soft":"#FDE2C4","pill":"#fde68a","pillfg":"#450a0a","wm":"#4F0F0F"}
+    }
+  }
+}
