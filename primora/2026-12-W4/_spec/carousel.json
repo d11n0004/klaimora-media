@@ -1,0 +1,322 @@
+[
+ {
+  "type": "cover",
+  "chip": "Untuk Kepala Puskesmas",
+  "pill": "TUTUP TAHUN",
+  "title": "PKP, lokmin, RUK:\n[[satu siklus]],\nbukan 3 tugas",
+  "sub": "Permenkes 19/2024 menaruhnya dalam satu alur manajemen klaster.",
+  "file": "2026-12-28-edukasi-siklus-pkp-01.png",
+  "lane": "edukasi",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "point",
+  "num": "41",
+  "label": "Pasal 41 ayat (3)",
+  "title": "Manajemen klaster punya [[3 bagian]]",
+  "body": "a. Penyusunan RUK dan RPK klaster\nb. Penggerakan dan pelaksanaan lewat rapat koordinasi dan lokmin bulanan/triwulanan\nc. Pengendalian, pengawasan, dan penilaian kinerja",
+  "file": "2026-12-28-edukasi-siklus-pkp-02.png",
+  "lane": "edukasi",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "point",
+  "num": "59",
+  "label": "Pasal 59",
+  "title": "Laporan kinerja [[berkala]]",
+  "body": "Paling sedikit 1 kali dalam 3 bulan, memuat pencapaian pelayanan dan manajemen. Dinkes kabupaten/kota mengevaluasi dan memberi umpan balik.",
+  "box_label": "catatan",
+  "box": "Indikator, instrumen, dan jadwal PKP ditetapkan Dinkes masing-masing. Ikuti SK/surat Dinkes kamu.",
+  "file": "2026-12-28-edukasi-siklus-pkp-03.png",
+  "lane": "edukasi",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "alurnya",
+  "title": "Dari capaian ke [[RUK 2028]]",
+  "items": [
+   [
+    "1",
+    "Hitung capaian PKP sesuai instrumen Dinkes"
+   ],
+   [
+    "2",
+    "Analisis indikator di bawah target (5M)"
+   ],
+   [
+    "3",
+    "Tulis rencana tindak lanjut"
+   ],
+   [
+    "4",
+    "Bahas di lokmin akhir tahun"
+   ],
+   [
+    "5",
+    "Pilih prioritas, susun RUK 2028 dan RPK 2027"
+   ]
+  ],
+  "file": "2026-12-28-edukasi-siklus-pkp-04.png",
+  "lane": "edukasi",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Siklus manajemen Puskesmas",
+  "pill": "SIMPAN",
+  "title": "Capaian rendah\n[[jangan berhenti]]\ndi laporan",
+  "sub": "Bawa ke lokmin, lalu ke RUK. Kirim ke rekan tim manajemen yang lagi nyusun PKP.",
+  "go": "simpan & kirim →",
+  "file": "2026-12-28-edukasi-siklus-pkp-05.png",
+  "lane": "edukasi",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Untuk Tim K3 Puskesmas",
+  "pill": "INDIKATOR 8 & 9",
+  "title": "SOP K3 sudah ada,\n[[kapan terakhir]]\ndireview?",
+  "sub": "Dua indikator proses keberhasilan K3 Puskesmas bicara soal SOP.",
+  "file": "2026-12-30-edukasi-review-sop-k3-01.png",
+  "lane": "edukasi",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "point",
+  "num": "8",
+  "label": "indikator proses",
+  "title": "Review SPO, [[rambu]], dan petunjuk K3",
+  "body": "Pedoman K3 di Puskesmas Bab V menyebut ukurannya: jumlah SPO.",
+  "box_label": "bukti yang bisa disiapkan",
+  "box": "Daftar SOP K3 yang ada + catatan review SOP dan rambu.",
+  "file": "2026-12-30-edukasi-review-sop-k3-02.png",
+  "lane": "edukasi",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "point",
+  "num": "9",
+  "label": "indikator proses",
+  "title": "Pembudayaan K3 lewat [[pemanfaatan SOP]]",
+  "body": "Ukurannya: jumlah pertemuan.",
+  "box_label": "bukti yang bisa disiapkan",
+  "box": "Daftar hadir dan notulen tiap sosialisasi SOP.",
+  "file": "2026-12-30-edukasi-review-sop-k3-03.png",
+  "lane": "edukasi",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "yang sering terjadi",
+  "title": "SOP ada, [[jejaknya]] tidak",
+  "items": [
+   [
+    "✕",
+    "SOP APD, APAR, tertusuk jarum, dan limbah belum pernah direview"
+   ],
+   [
+    "✕",
+    "Sosialisasi jalan, tapi daftar hadir dan notulen tidak ada"
+   ],
+   [
+    "✓",
+    "Catat tiap review dan tiap pertemuan, supaya jumlahnya bisa dihitung"
+   ]
+  ],
+  "file": "2026-12-30-edukasi-review-sop-k3-04.png",
+  "lane": "edukasi",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Tim K3 Puskesmas",
+  "pill": "SIMPAN",
+  "title": "Review [[tercatat]],\nsosialisasi\n[[terhitung]]",
+  "sub": "Sumber: Pedoman K3 di Puskesmas, Bab V. Kirim ke Ketua Tim K3 kamu.",
+  "go": "simpan & kirim →",
+  "file": "2026-12-30-edukasi-review-sop-k3-05.png",
+  "lane": "edukasi",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Ceklis Tim Mutu",
+  "pill": "AWAL TAHUN",
+  "title": "Ceklis alat\n[[audit internal]]\nTim Mutu",
+  "sub": "Centang yang sudah ada sebelum jadwal audit tahun ini disusun.",
+  "file": "2027-01-01-ceklis-audit-tim-mutu-01.png",
+  "lane": "ceklis",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "supervisi & audit",
+  "title": "Instrumen [[cek]]",
+  "items": [
+   [
+    "✓",
+    "Instrumen self-assessment akreditasi"
+   ],
+   [
+    "✓",
+    "Peta telusur elemen penilaian ke bukti"
+   ],
+   [
+    "✓",
+    "Instrumen audit internal"
+   ],
+   [
+    "✓",
+    "Formulir observasi kepatuhan INM"
+   ]
+  ],
+  "file": "2027-01-01-ceklis-audit-tim-mutu-02.png",
+  "lane": "ceklis",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "setelah audit",
+  "title": "Temuan sampai [[tertutup]]",
+  "items": [
+   [
+    "✓",
+    "Berita acara dan daftar temuan audit"
+   ],
+   [
+    "✓",
+    "Formulir verifikasi penutupan temuan"
+   ],
+   [
+    "✓",
+    "Instrumen mock tracer"
+   ],
+   [
+    "✓",
+    "Rekap self-assessment dan audit internal (Excel)"
+   ]
+  ],
+  "file": "2027-01-01-ceklis-audit-tim-mutu-03.png",
+  "lane": "ceklis",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "point",
+  "num": "✓",
+  "label": "kenapa penting",
+  "title": "Hasil cek jadi [[daftar kesenjangan]]",
+  "body": "Rekap self-assessment mengubah hasil cek menjadi skor kesiapan dan daftar kesenjangan.",
+  "box_label": "peta telusur",
+  "box": "Menunjukkan lokasi tiap dokumen dan pemiliknya saat surveior menagih.",
+  "file": "2027-01-01-ceklis-audit-tim-mutu-04.png",
+  "lane": "ceklis",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Paket Dokumen Inti Tim Mutu",
+  "pill": "PRIMORA",
+  "title": "Belum lengkap?\nSemua ada di\n[[satu paket]]",
+  "sub": "60 dokumen Word + 5 alat Excel. Template draf, sesuaikan dan tetapkan oleh Kepala Puskesmas.",
+  "go": "cek detail isinya di link bio →",
+  "file": "2027-01-01-ceklis-audit-tim-mutu-05.png",
+  "lane": "ceklis",
+  "counter": "05 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Untuk Kepala Puskesmas & Klaster 1",
+  "pill": "KIT PKP",
+  "title": "PKP, lokmin,\nRUK 2028 dalam\n[[satu kit]]",
+  "sub": "19 dokumen Word + 3 alat Excel. Tinggal isi sesuai Puskesmas kamu.",
+  "file": "2027-01-03-jualan-kit-pkp-01.png",
+  "lane": "jualan",
+  "counter": "01 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "kamu lagi ngalamin ini?",
+  "title": "Tutup tahun [[selalu mepet]]",
+  "items": [
+   [
+    "✕",
+    "Data capaian tersebar di banyak aplikasi dan file"
+   ],
+   [
+    "✕",
+    "Lokmin cuma daftar hadir dan foto, notulennya tidak ada"
+   ],
+   [
+    "✕",
+    "RUK tahun depan menyalin tahun lalu"
+   ]
+  ],
+  "file": "2027-01-03-jualan-kit-pkp-02.png",
+  "lane": "jualan",
+  "counter": "02 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "isi kit · word",
+  "title": "5 folder [[siap edit]]",
+  "items": [
+   [
+    "00",
+    "Panduan, rencana kerja Des–Jan, cek kesiapan"
+   ],
+   [
+    "01",
+    "PKP: kerangka laporan, analisis 5M, RTL"
+   ],
+   [
+    "02",
+    "Lokmin: undangan, notulen, tindak lanjut"
+   ],
+   [
+    "03",
+    "RUK 2028: template, matriks USG, RPK"
+   ],
+   [
+    "04",
+    "Daftar arsip tutup tahun"
+   ]
+  ],
+  "file": "2027-01-03-jualan-kit-pkp-03.png",
+  "lane": "jualan",
+  "counter": "03 / 05"
+ },
+ {
+  "type": "list",
+  "chip": "isi kit · excel",
+  "title": "Kalkulator yang [[menyesuaikan]]",
+  "items": [
+   [
+    "✓",
+    "Kalkulator PKP: indikator, target, dan batas kategori bisa diganti sesuai instrumen Dinkes"
+   ],
+   [
+    "✓",
+    "Pelacak tindak lanjut dengan status otomatis"
+   ],
+   [
+    "✓",
+    "Rekap capaian bulanan + proyeksi akhir tahun"
+   ]
+  ],
+  "file": "2027-01-03-jualan-kit-pkp-04.png",
+  "lane": "jualan",
+  "counter": "04 / 05"
+ },
+ {
+  "type": "cover",
+  "chip": "Kit PKP & Tutup Tahun",
+  "pill": "PRIMORA",
+  "title": "Capaian rendah\nlangsung jadi\n[[RUK 2028]]",
+  "sub": "Template draf, sesuaikan dan tetapkan oleh Kepala Puskesmas. Jadwal kirim tetap ikut Dinkes kamu.",
+  "go": "cek detail isinya di link bio →",
+  "file": "2027-01-03-jualan-kit-pkp-05.png",
+  "lane": "jualan",
+  "counter": "05 / 05"
+ }
+]

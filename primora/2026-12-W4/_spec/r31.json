@@ -1,0 +1,34 @@
+{
+ "chip": "// manajemen puskesmas",
+ "pill": "REELS",
+ "theme": "gelap",
+ "music": "upbeat",
+ "scenes": [
+  [
+   "kepala puskesmas,",
+   "Capaian rendah\n[[jangan berhenti]]\ndi laporan PKP.",
+   "small"
+  ],
+  [
+   "alurnya:",
+   "LIST:Analisis 5M|Rencana tindak lanjut|Bahas di lokmin|Masuk RUK 2028",
+   null
+  ],
+  [
+   "jadwal PKP?",
+   "[[Ikut Dinkes]]\nmasing-masing.",
+   "small"
+  ],
+  [
+   "",
+   "CTA:Satu alur,\n[[bukan 3 tugas.]]",
+   null
+  ]
+ ],
+ "durations": [
+  4.4,
+  5.6,
+  3.8,
+  3.8
+ ]
+}

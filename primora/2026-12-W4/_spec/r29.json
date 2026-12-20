@@ -1,0 +1,34 @@
+{
+ "chip": "// tim mutu puskesmas",
+ "pill": "REELS",
+ "theme": "navy",
+ "music": "kalem",
+ "scenes": [
+  [
+   "ketua tim mutu,",
+   "Dokumen mutu kamu\nada [[berapa versi?]]",
+   "small"
+  ],
+  [
+   "masalahnya,",
+   "petugas sulit\nnunjukin [[versi\nyang mutakhir.]]",
+   "small"
+  ],
+  [
+   "yang bikin rapi:",
+   "LIST:Daftar induk dokumen|Riwayat perubahan|Daftar distribusi",
+   null
+  ],
+  [
+   "",
+   "CTA:Satu daftar,\n[[satu versi berlaku.]]",
+   null
+  ]
+ ],
+ "durations": [
+  4.4,
+  4.4,
+  5.0,
+  4.0
+ ]
+}
