@@ -1,0 +1,58 @@
+{
+ "chip": "// tim k3 puskesmas",
+ "pill": "REELS",
+ "theme": "gelap",
+ "music": "tegang",
+ "scenes": [
+  [
+   "tim k3 puskesmas,",
+   "Register kasus K3\n[[2027 sudah dibuka?]]",
+   "small"
+  ],
+  [
+   "pedoman k3 bab v,",
+   "angka kecelakaan &\npenyakit petugas =\n[[indikator output.]]",
+   "small"
+  ],
+  [
+   "yang dicatat (tabel hlm 48):",
+   "LIST:Tertusuk jarum|Penyakit umum|Diduga PAK|PAK|Kecelakaan kerja",
+   null
+  ],
+  [
+   "masalahnya,",
+   "kasus terjadi, tapi\n[[register & formulir\nlaporannya nggak ada.]]",
+   "small"
+  ],
+  [
+   "akibatnya,",
+   "angka kecelakaan\n[[kosong saat ditanya.]]",
+   "small"
+  ],
+  [
+   "permenkes 52/2018 pasal 10,",
+   "laporan K3\n[[per semester\ndan tahunan.]]",
+   "small"
+  ],
+  [
+   "mulai januari:",
+   "LIST:Catat tiap kasus|Rekap tiap bulan|Rekap semester & tahun",
+   null
+  ],
+  [
+   "",
+   "CTA:Satu register,\n[[rekap tiap bulan.]]",
+   null
+  ]
+ ],
+ "durations": [
+  5.0,
+  5.4,
+  6.0,
+  5.2,
+  4.6,
+  5.0,
+  5.6,
+  4.8
+ ]
+}

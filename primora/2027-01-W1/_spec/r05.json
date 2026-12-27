@@ -1,0 +1,58 @@
+{
+ "chip": "// tim mutu puskesmas",
+ "pill": "REELS",
+ "theme": "navy",
+ "music": "kalem",
+ "scenes": [
+  [
+   "ketua tim mutu,",
+   "Kalender mutu 2027\n[[sudah disusun?]]",
+   "small"
+  ],
+  [
+   "masalahnya,",
+   "audit, survei, rapat\ntinjauan [[cuma\ndiingat-ingat.]]",
+   "small"
+  ],
+  [
+   "yang masuk kalender:",
+   "LIST:Audit internal|Survei kepuasan & budaya keselamatan|Rapat tinjauan manajemen|Tenggat CAPA|Retensi dokumen",
+   null
+  ],
+  [
+   "contoh nyata,",
+   "Dinkes menagih\nlaporan mutu [[minimal\nsetahun sekali.]]",
+   "small"
+  ],
+  [
+   "kalau tanpa jadwal,",
+   "temuan audit lama\n[[tanpa log\ntindak lanjut.]]",
+   "small"
+  ],
+  [
+   "akibatnya,",
+   "verifikasi penutupan\n[[tidak bisa\nditunjukkan.]]",
+   "small"
+  ],
+  [
+   "sepakati dulu dengan kapus:",
+   "LIST:Kode dokumen|Kalender rapat|Tenggat CAPA|Format dashboard",
+   null
+  ],
+  [
+   "",
+   "CTA:Satu kalender,\n[[semua tenggat\nkelihatan.]]",
+   null
+  ]
+ ],
+ "durations": [
+  5.0,
+  5.0,
+  6.5,
+  5.0,
+  5.0,
+  4.8,
+  6.0,
+  4.8
+ ]
+}

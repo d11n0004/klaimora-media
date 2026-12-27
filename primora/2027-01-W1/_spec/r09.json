@@ -1,0 +1,58 @@
+{
+ "chip": "// tim mutu puskesmas",
+ "pill": "REELS",
+ "theme": "navy",
+ "music": "upbeat",
+ "scenes": [
+  [
+   "ketua tim mutu,",
+   "Rekap indikator\nmutu [[masih manual?]]",
+   "small"
+  ],
+  [
+   "yang sering terjadi,",
+   "rekap bulanan ke\nKapus disusun dari\n[[format yang beda.]]",
+   "small"
+  ],
+  [
+   "alur yang rapi:",
+   "LIST:Profil indikator|Pengumpulan & validasi data|Dashboard bulanan|Analisis tren|Rencana perbaikan",
+   null
+  ],
+  [
+   "kenapa penting,",
+   "surveior menelusur\nindikator [[yang tidak\ncapai target.]]",
+   "small"
+  ],
+  [
+   "yang dicari,",
+   "analisis tren dan\n[[rencana tindak lanjut\nyang terdokumentasi.]]",
+   "small"
+  ],
+  [
+   "paket dokumen inti tim mutu:",
+   "LIST:60 dokumen Word (9 SPO)|Dashboard INM, IMPP, IMPEL|Register CAPA & risiko|Rekap self-assessment",
+   null
+  ],
+  [
+   "",
+   "Template draf,\nsesuaikan dan tetapkan\noleh [[Kepala Puskesmas.]]",
+   "small"
+  ],
+  [
+   "",
+   "CTA:Cek detail isinya\n[[di link bio.]]",
+   null
+  ]
+ ],
+ "durations": [
+  5.0,
+  5.2,
+  6.5,
+  5.0,
+  5.0,
+  6.5,
+  4.6,
+  4.6
+ ]
+}
